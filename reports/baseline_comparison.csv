@@ -1,0 +1,5 @@
+subset,model_version,n_train_engines,n_test_engines,regimes,active_sensors,held_out_mae,held_out_rmse,held_out_r2,held_out_nasa_score,random_split_mae_audit,random_split_rmse_audit,random_split_r2_audit
+FD001,baseline-gbr-v1.0,80,20,1,12,29.1822,36.9861,0.5811,214434.61,32.5328,41.9243,0.4905
+FD002,baseline-gbr-v1.0,207,52,6,12,32.7743,40.6005,0.5684,1626856.31,37.5502,46.1258,0.4734
+FD003,baseline-gbr-v1.0,80,20,1,13,66.2136,86.4512,0.2581,9454103134.6,49.1925,67.0644,0.3752
+FD004,baseline-gbr-v1.0,198,50,6,13,67.4259,87.9902,0.2853,136626116758.47,58.307,75.2994,0.3303

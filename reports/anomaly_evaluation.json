@@ -1,0 +1,96 @@
+{
+  "FD001": {
+    "subset": "FD001",
+    "active_sensors": 12,
+    "excluded_sensors": [
+      "sensor_1",
+      "sensor_5",
+      "sensor_6",
+      "sensor_8",
+      "sensor_10",
+      "sensor_13",
+      "sensor_16",
+      "sensor_18",
+      "sensor_19"
+    ],
+    "healthy_ref_rows": 4701,
+    "if_threshold": 0.0,
+    "if_severe_threshold": 0.05,
+    "healthy_test_rows": 1190,
+    "healthy_test_global_fp_pct": 2.94,
+    "healthy_test_any_fp_pct": 4.87,
+    "late_test_rows_rul_le_30": 73,
+    "late_test_global_detect_pct": 100.0,
+    "late_test_any_detect_pct": 100.0
+  },
+  "FD002": {
+    "subset": "FD002",
+    "active_sensors": 12,
+    "excluded_sensors": [
+      "sensor_1",
+      "sensor_5",
+      "sensor_6",
+      "sensor_8",
+      "sensor_10",
+      "sensor_13",
+      "sensor_16",
+      "sensor_18",
+      "sensor_19"
+    ],
+    "healthy_ref_rows": 12372,
+    "if_threshold": 0.0,
+    "if_severe_threshold": 0.05,
+    "healthy_test_rows": 3070,
+    "healthy_test_global_fp_pct": 2.74,
+    "healthy_test_any_fp_pct": 3.91,
+    "late_test_rows_rul_le_30": 216,
+    "late_test_global_detect_pct": 91.67,
+    "late_test_any_detect_pct": 92.59
+  },
+  "FD003": {
+    "subset": "FD003",
+    "active_sensors": 13,
+    "excluded_sensors": [
+      "sensor_1",
+      "sensor_5",
+      "sensor_8",
+      "sensor_10",
+      "sensor_13",
+      "sensor_16",
+      "sensor_18",
+      "sensor_19"
+    ],
+    "healthy_ref_rows": 5816,
+    "if_threshold": -0.0,
+    "if_severe_threshold": 0.05,
+    "healthy_test_rows": 1408,
+    "healthy_test_global_fp_pct": 0.0,
+    "healthy_test_any_fp_pct": 0.64,
+    "late_test_rows_rul_le_30": 51,
+    "late_test_global_detect_pct": 100.0,
+    "late_test_any_detect_pct": 100.0
+  },
+  "FD004": {
+    "subset": "FD004",
+    "active_sensors": 13,
+    "excluded_sensors": [
+      "sensor_1",
+      "sensor_5",
+      "sensor_8",
+      "sensor_10",
+      "sensor_13",
+      "sensor_16",
+      "sensor_18",
+      "sensor_19"
+    ],
+    "healthy_ref_rows": 15095,
+    "if_threshold": 0.0,
+    "if_severe_threshold": 0.077,
+    "healthy_test_rows": 3524,
+    "healthy_test_global_fp_pct": 1.14,
+    "healthy_test_any_fp_pct": 2.04,
+    "late_test_rows_rul_le_30": 217,
+    "late_test_global_detect_pct": 96.31,
+    "late_test_any_detect_pct": 98.16
+  }
+}

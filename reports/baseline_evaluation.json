@@ -1,0 +1,266 @@
+{
+  "sklearn_version": "1.9.0",
+  "split_strategy": "GroupShuffleSplit(test_size=0.2, random_state=42)",
+  "feature_columns": [
+    "cycle",
+    "Fan inlet temperature (\u00b0R)",
+    "LPC outlet temperature (\u00b0R)",
+    "HPC outlet temperature (\u00b0R)",
+    "temperature_difference",
+    "HPC_temperature_rolling_mean"
+  ],
+  "subsets": {
+    "FD001": {
+      "subset": "FD001",
+      "model_version": "baseline-gbr-v1.0",
+      "sklearn_version": "1.9.0",
+      "n_train_rows": 10270,
+      "n_test_rows": 2826,
+      "n_train_engines": 80,
+      "n_test_engines": 20,
+      "regimes": 1,
+      "active_sensors": 12,
+      "excluded_sensors": [
+        "sensor_1",
+        "sensor_5",
+        "sensor_6",
+        "sensor_8",
+        "sensor_10",
+        "sensor_13",
+        "sensor_16",
+        "sensor_18",
+        "sensor_19"
+      ],
+      "healthy_rul_cutoff": 154.0,
+      "healthy_ref_rows": 4701,
+      "healthy_test_warn_flag_pct": 2.02,
+      "healthy_test_severe_flag_pct": 0.0,
+      "held_out_engine_split": {
+        "mae": 29.1822,
+        "rmse": 36.9861,
+        "r2": 0.5811,
+        "nasa_score": 214434.61,
+        "nasa_mean": 75.8792
+      },
+      "naive_random_row_split_audit": {
+        "mae": 32.5328,
+        "rmse": 41.9243,
+        "r2": 0.4905,
+        "nasa_score": 1267528.37,
+        "nasa_mean": 483.7895
+      },
+      "diagnostics": {
+        "rows": 13096,
+        "engines": 100,
+        "cycle_min": 31,
+        "cycle_median": 133.5,
+        "cycle_max": 303,
+        "nulls": 0,
+        "duplicates": 0,
+        "starts_at_cycle_1": true,
+        "cycles_contiguous": true,
+        "rul_decrements_by_1": true,
+        "rul_min": 7.0,
+        "rul_median": 140.0,
+        "rul_max": 340.0,
+        "constant_channels": [
+          "op3",
+          "sensor_1",
+          "sensor_5",
+          "sensor_10",
+          "sensor_16",
+          "sensor_18",
+          "sensor_19"
+        ],
+        "near_constant_channels": [
+          "sensor_6",
+          "sensor_8",
+          "sensor_13"
+        ]
+      },
+      "trained_at_utc": "2026-12-25T05:42:46+00:00"
+    },
+    "FD002": {
+      "subset": "FD002",
+      "model_version": "baseline-gbr-v1.0",
+      "sklearn_version": "1.9.0",
+      "n_train_rows": 26904,
+      "n_test_rows": 7087,
+      "n_train_engines": 207,
+      "n_test_engines": 52,
+      "regimes": 6,
+      "active_sensors": 12,
+      "excluded_sensors": [
+        "sensor_1",
+        "sensor_5",
+        "sensor_6",
+        "sensor_8",
+        "sensor_10",
+        "sensor_13",
+        "sensor_16",
+        "sensor_18",
+        "sensor_19"
+      ],
+      "healthy_rul_cutoff": 158.0,
+      "healthy_ref_rows": 12372,
+      "healthy_test_warn_flag_pct": 1.69,
+      "healthy_test_severe_flag_pct": 0.0,
+      "held_out_engine_split": {
+        "mae": 32.7743,
+        "rmse": 40.6005,
+        "r2": 0.5684,
+        "nasa_score": 1626856.31,
+        "nasa_mean": 229.555
+      },
+      "naive_random_row_split_audit": {
+        "mae": 37.5502,
+        "rmse": 46.1258,
+        "r2": 0.4734,
+        "nasa_score": 7277982.24,
+        "nasa_mean": 1070.4489
+      },
+      "diagnostics": {
+        "rows": 33991,
+        "engines": 259,
+        "cycle_min": 21,
+        "cycle_median": 132.0,
+        "cycle_max": 367,
+        "nulls": 0,
+        "duplicates": 0,
+        "starts_at_cycle_1": true,
+        "cycles_contiguous": true,
+        "rul_decrements_by_1": true,
+        "rul_min": 6.0,
+        "rul_median": 143.0,
+        "rul_max": 377.0,
+        "constant_channels": [],
+        "near_constant_channels": []
+      },
+      "trained_at_utc": "2026-12-25T05:43:10+00:00"
+    },
+    "FD003": {
+      "subset": "FD003",
+      "model_version": "baseline-gbr-v1.0",
+      "sklearn_version": "1.9.0",
+      "n_train_rows": 13147,
+      "n_test_rows": 3449,
+      "n_train_engines": 80,
+      "n_test_engines": 20,
+      "regimes": 1,
+      "active_sensors": 13,
+      "excluded_sensors": [
+        "sensor_1",
+        "sensor_5",
+        "sensor_8",
+        "sensor_10",
+        "sensor_13",
+        "sensor_16",
+        "sensor_18",
+        "sensor_19"
+      ],
+      "healthy_rul_cutoff": 177.0,
+      "healthy_ref_rows": 5816,
+      "healthy_test_warn_flag_pct": 0.64,
+      "healthy_test_severe_flag_pct": 0.0,
+      "held_out_engine_split": {
+        "mae": 66.2136,
+        "rmse": 86.4512,
+        "r2": 0.2581,
+        "nasa_score": 9454103134.6,
+        "nasa_mean": 2741114.275
+      },
+      "naive_random_row_split_audit": {
+        "mae": 49.1925,
+        "rmse": 67.0644,
+        "r2": 0.3752,
+        "nasa_score": 6408212974.28,
+        "nasa_mean": 1930184.6308
+      },
+      "diagnostics": {
+        "rows": 16596,
+        "engines": 100,
+        "cycle_min": 38,
+        "cycle_median": 148.0,
+        "cycle_max": 475,
+        "nulls": 0,
+        "duplicates": 0,
+        "starts_at_cycle_1": true,
+        "cycles_contiguous": true,
+        "rul_decrements_by_1": true,
+        "rul_min": 6.0,
+        "rul_median": 159.0,
+        "rul_max": 483.0,
+        "constant_channels": [
+          "op3",
+          "sensor_1",
+          "sensor_5",
+          "sensor_16",
+          "sensor_18",
+          "sensor_19"
+        ],
+        "near_constant_channels": [
+          "sensor_8",
+          "sensor_13"
+        ]
+      },
+      "trained_at_utc": "2026-12-25T05:43:16+00:00"
+    },
+    "FD004": {
+      "subset": "FD004",
+      "model_version": "baseline-gbr-v1.0",
+      "sklearn_version": "1.9.0",
+      "n_train_rows": 32498,
+      "n_test_rows": 8716,
+      "n_train_engines": 198,
+      "n_test_engines": 50,
+      "regimes": 6,
+      "active_sensors": 13,
+      "excluded_sensors": [
+        "sensor_1",
+        "sensor_5",
+        "sensor_8",
+        "sensor_10",
+        "sensor_13",
+        "sensor_16",
+        "sensor_18",
+        "sensor_19"
+      ],
+      "healthy_rul_cutoff": 193.0,
+      "healthy_ref_rows": 15095,
+      "healthy_test_warn_flag_pct": 0.99,
+      "healthy_test_severe_flag_pct": 0.0,
+      "held_out_engine_split": {
+        "mae": 67.4259,
+        "rmse": 87.9902,
+        "r2": 0.2853,
+        "nasa_score": 136626116758.47,
+        "nasa_mean": 15675323.171
+      },
+      "naive_random_row_split_audit": {
+        "mae": 58.307,
+        "rmse": 75.2994,
+        "r2": 0.3303,
+        "nasa_score": 213466715552.82,
+        "nasa_mean": 25896726.3803
+      },
+      "diagnostics": {
+        "rows": 41214,
+        "engines": 248,
+        "cycle_min": 19,
+        "cycle_median": 153.5,
+        "cycle_max": 486,
+        "nulls": 0,
+        "duplicates": 0,
+        "starts_at_cycle_1": true,
+        "cycles_contiguous": true,
+        "rul_decrements_by_1": true,
+        "rul_min": 6.0,
+        "rul_median": 171.0,
+        "rul_max": 553.0,
+        "constant_channels": [],
+        "near_constant_channels": []
+      },
+      "trained_at_utc": "2026-12-25T05:43:35+00:00"
+    }
+  }
+}
